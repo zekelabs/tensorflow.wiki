@@ -26,3 +26,5 @@ e = c + d
 
 #### tf.constant() 
 creats a "constant" op. It takes a single value & output same value to nodes directly connected.
+
+![](https://www.safaribooksonline.com/library/view/tensorflow-for-machine/9781939902351/assets/vector_graph.png)
