@@ -1,0 +1,1 @@
+![](https://www.safaribooksonline.com/library/view/tensorflow-for-machine/9781939902351/assets/training-loop.png)
