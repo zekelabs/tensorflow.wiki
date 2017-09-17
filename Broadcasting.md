@@ -1,0 +1,1 @@
+https://docs.scipy.org/doc/numpy-1.13.0/user/basics.broadcasting.html
